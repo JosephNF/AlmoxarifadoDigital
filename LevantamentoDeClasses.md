@@ -24,6 +24,7 @@
 
 ### Usuário
   - CRUD pessoa
-  - Create Read componente
+  - CRUD componente
   - Read chave
-  - CRUD emprestimo
+  - Create, Read, emprestimo
+  - Atualizar status de devolução do empréstimo
